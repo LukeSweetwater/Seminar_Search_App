@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Seminar_Search_App" mvid="2012415c3ef048e0862302b7583cecfa">
+  <java-to-managed>
+    <entry java-name="crc64d2e9f81d508e6337/MainActivity" managed-name="Seminar_Search_App.MainActivity, Seminar_Search_App" managed-type-token-id="33554442" />
+    <entry java-name="crc64d2e9f81d508e6337/MainApplication" managed-name="Seminar_Search_App.MainApplication, Seminar_Search_App" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64d2e9f81d508e6337/MainActivity" managed-name="Seminar_Search_App.MainActivity, Seminar_Search_App" managed-type-token-id="33554442" />
+    <entry java-name="crc64d2e9f81d508e6337/MainApplication" managed-name="Seminar_Search_App.MainApplication, Seminar_Search_App" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>
